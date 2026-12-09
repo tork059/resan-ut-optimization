@@ -12,7 +12,7 @@
   <div class="bar-in">
     <span class="brand"><b>◤</b>ПУЛЬТ ОПТИМИЗАЦИИ · РЕСАН УТ</span>
     <nav class="chips">
-      <a href="#res">ресурсы</a>
+      <a href="#results">результаты</a><a href="#res">исходные ресурсы</a>
       <a href="#kont">контуры</a>
       <a href="#och">очередь</a>
       <a href="#zam">замеры</a>
@@ -30,47 +30,46 @@
   <div class="head">
     <div>
       <h1>Оптимизация рабочей базы 1С:УТ</h1>
-      <p class="subt">Три направления работ конкурируют за один и тот же дефицит — свободные часы суток. Регламентным заданиям нужно машинное время, удалению помеченных объектов нужно окно без пользователей, переводу клиентов нужно окно на переключение. Поэтому всё считается от одной сетки суток.</p>
+      <p class="subt">Оптимизация регламентных и фоновых заданий, массовая очистка данных и анализ клиентской нагрузки. Итоги: 4 часа освобождённого дневного окна, оптимизированное ночное выполнение и более 1 млн физически удалённых объектов без выявленных ошибок.</p>
     </div>
     <div class="stamp">
-      <span>черновик <b>0.7</b></span>
-      <span>12.10.2026</span>
+      <span>версия <b>0.8</b></span>
+      <span>09.12.2026</span>
       <span>данные: <b>32 дня</b> журнала</span>
       <span>расписания: <b>21.09.2026</b></span>
     </div>
   </div>
 
-  <div class="warnbox acc">
-    <b>Что здесь измерено, а что нет.</b> Контур «Регламентные задания» посчитан по журналу регистрации за 16.08–16.09.2026 и полной выгрузке расписаний 98 заданий. Дополнительно проведён <a href="#audit">недельный аудит активности пользователей и процессов</a> и <a href="#terminals">сравнение работы на двух терминальных серверах</a>. Объём базы, время открытия форм и применимость тонкого клиента требуют отдельных замеров и проверки. Пустая шкала на пульте — это не ноль, а «не измерено».
-  </div>
+  <div class="warnbox acc"><b>Актуальный срез — 09.12.2026.</b> Результаты сверены с закрытыми задачами и подтверждением руководителя проекта. Карта суток и числовые показатели исходного аудита относятся к августу–сентябрю 2026 года; это историческая модель, а не повторный замер после внедрения.</div>
 
-  <!-- ══ РЕСУРСЫ ══ -->
+  <section class="block" id="results"><h2>Подтверждённые результаты</h2><div class="pad"><div class="res"><div><div class="rv">4 часа</div><h3>дневного окна освобождено</h3><p class="sm">Оптимизированы регламентные и фоновые задания; устранены дублирующие операции.</p></div><div><div class="rv">Ночь</div><h3>выполнение оптимизировано</h3><p class="sm">Изменено распределение нагрузки. Итоговый замер ночного машинного времени не указан.</p></div><div><div class="rv">Более 1 млн</div><h3>объектов физически удалено</h3><p class="sm">Масштабировано штатное решение; выполнены анализ зависимостей, пакетное удаление и проверки.</p></div><div><div class="rv">Около 50 тыс.</div><h3>карточек контрагентов обработано</h3><p class="sm">Смежный результат качества НСИ: использованные связи и закрытые периоды защищены.</p></div></div><p class="sm" style="margin-top:16px">Количество объектов не равно уменьшению размера файла базы. Ускорение всех пользовательских операций и эффект в гигабайтах не заявляются без отдельных замеров. Источник итогов 4 часа, ночной оптимизации и удаления более 1 млн объектов — подтверждение руководителя проекта от 09.12.2026.</p></div></section>
+<!-- ══ РЕСУРСЫ ══ -->
   <section class="block" id="res">
-    <h2>Ресурсы базы <em>четыре дефицита, за которые конкурируют все три контура</em></h2>
+    <h2>Исходные ресурсы базы <em>исторический срез до изменений</em></h2>
     <div class="res">
       <div>
-        <div class="rt"><b>Вечернее окно 15:00–21:00</b><span class="tag t-bad">занято</span></div>
+        <div class="rt"><b>Вечернее окно 15:00–21:00</b><span class="tag t-bad">исходный срез</span></div>
         <div class="rv" id="r1">5,5<small> ч/сут</small></div>
         <div class="gauge"><i class="over" id="g1" style="width: 92.016667%;"></i><span class="tgt" style="left:25%"></span></div>
         <div class="rn">Плотность <b id="d1">0,92</b> ч машинного времени на час календарного. Цель — <b>0,25</b> (отметка на шкале). Под новое регламентное задание.</div>
       </div>
       <div>
-        <div class="rt"><b>Ночь 21:00–9:00</b><span class="tag t-warn">плотнее дня</span></div>
+        <div class="rt"><b>Ночь 21:00–9:00</b><span class="tag t-warn">до оптимизации</span></div>
         <div class="rv">1,14<small> ч/ч</small></div>
         <div class="gauge"><i class="over" style="width:100%"></i><span class="tgt" style="left:70%"></span></div>
-        <div class="rn">Против 0,98 днём. Ночь — не резерв: и перенос заданий, и окно под удаление помеченных объектов упрутся в неё. Требует пересборки, а не досыпания.</div>
+        <div class="rn">Против 0,98 днём. На исходном срезе ночь — не резерв: и перенос заданий, и окно под удаление помеченных объектов упрутся в неё. После этого ночное выполнение оптимизировано; свежий количественный замер не предоставлен.</div>
       </div>
       <div>
         <div class="rt"><b>Объём базы и мусор</b><span class="tag t-none">не измерено</span></div>
         <div class="rv unk">— <small>нет данных</small></div>
         <div class="gauge empty"></div>
-        <div class="rn">Неизвестны: размер базы, топ таблиц, число помеченных на удаление объектов, дата последнего успешного УПО. Замер «Объём базы и помеченные объекты».</div>
+        <div class="rn">В исходном аудите не были сняты: размер базы, топ таблиц, число помеченных на удаление объектов, дата последнего успешного УПО. Замер «Объём базы и помеченные объекты».</div>
       </div>
       <div>
         <div class="rt"><b>Клиентские сеансы</b><span class="tag t-none">не измерено</span></div>
         <div class="rv unk">— <small>нет данных</small></div>
         <div class="gauge empty"></div>
-        <div class="rn">Неизвестны: число сеансов по типу клиента, пиковая одновременность, время открытия форм. Замер «Клиенты и сеансы».</div>
+        <div class="rn">В исходном аудите не были сняты: число сеансов по типу клиента, пиковая одновременность, время открытия форм. Замер «Клиенты и сеансы».</div>
       </div>
     </div>
   </section>
@@ -79,19 +78,19 @@
   <section class="block" id="kont">
     <h2>Контуры работ <em>у каждого свой инструмент и своя единица измерения</em></h2>
     <div class="tabs" role="tablist">
-      <button role="tab" id="t1" aria-controls="p1" aria-selected="true"><span class="n">Регламентные задания</span><span class="s">измерено · 819,7 ч за 32 дня</span></button>
-      <button role="tab" id="t2" aria-controls="p2" aria-selected="false"><span class="n">Помеченные на удаление</span><span class="s">обследование не начато</span></button>
-      <button role="tab" id="t3" aria-controls="p3" aria-selected="false"><span class="n">Толстый → тонкий клиент</span><span class="s">упирается в тип форм</span></button>
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true"><span class="n">Регламентные задания</span><span class="s">оптимизация выполнена · архив модели</span></button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false"><span class="n">Помеченные на удаление</span><span class="s">внедрено · более 1 млн удалено</span></button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false"><span class="n">Толстый → тонкий клиент</span><span class="s">обследование закрыто · переход отложен</span></button>
     </div>
 
     <!-- ── Регламентные задания ── -->
-    <div class="panel" id="p1" role="tabpanel" aria-labelledby="t1">
+    <div class="panel" id="p1" role="tabpanel" aria-labelledby="t1"><div class="warnbox acc" style="margin-bottom:16px"><b>Оптимизация внедрена.</b> Освобождено 4 часа дневного окна, ночное выполнение оптимизировано. Ниже сохранена исходная модель расписаний и предложенного сценария: её значения не являются фактическим замером после изменений.</div>
       <div class="pgrid">
         <div class="main">
           <div class="ctl">
             <div class="sw2" role="group" aria-label="Сценарий суток">
-              <button type="button" id="bn" aria-pressed="true">Как сейчас</button>
-              <button type="button" id="ba" aria-pressed="false">После правок расписаний</button>
+              <button type="button" id="bn" aria-pressed="true">Исходный срез 21.09</button>
+              <button type="button" id="ba" aria-pressed="false">Расчётный сценарий</button>
             </div>
             <span class="sm">В окне 15:00–21:00: <b id="ws">5,5</b> ч/сут · плотность <b id="wd">0,92</b></span>
           </div>
@@ -122,7 +121,7 @@
           <div>
             <h4 style="color:var(--bad)">Неизвестно</h4>
             <ul class="miss">
-              <li>Ожидания на управляемых блокировках — не замерялись ни разу</li>
+              <li>Проверка блокировок завершена подрядчиком; основная причина общего замедления не подтвердилась</li>
               <li>Допустимая задержка данных на сайтах (каталог, остатки)</li>
               <li>Профиль нового регламентного задания</li>
             </ul>
@@ -131,238 +130,17 @@
       </div>
     </div>
 
-    <!-- ── Помеченные на удаление ── -->
-    <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden="">
-      <div class="pgrid">
-        <div class="main">
-          <p style="margin-bottom:14px">Удаление помеченных объектов — операция, которая читает всю базу на поиск ссылок и монопольно блокирует её на время выполнения. Значит, это не «включить и забыть», а работа, которой нужно окно и оценка длительности. Ни того, ни другого без замера назначить нельзя, поэтому контур начинается с обследования.</p>
-
-          <h3 style="font-size:15px;margin-bottom:8px">Карточка замера «Объём базы и помеченные объекты» — что снять с базы</h3>
-          <div class="tw" style="border:1px solid var(--rule)">
-            <table>
-              <thead><tr><th>Показатель</th><th>Откуда берётся</th><th>Зачем нужен</th><th style="text-align:right">Значение</th></tr></thead>
-              <tbody>
-                <tr><td>Размер базы, ГБ</td><td class="sm">Администрирование СУБД</td><td class="sm">База сравнения для оценки эффекта</td><td class="r dim">—</td></tr>
-                <tr><td>Топ-20 таблиц по объёму</td><td class="sm">Запрос к СУБД по размеру таблиц</td><td class="sm">Покажет, даст ли УПО эффект вообще: мусор может быть не в объектах, а в регистрах и журнале</td><td class="r dim">—</td></tr>
-                <tr><td>Помечено на удаление: справочники</td><td class="sm">Обработка поиска помеченных объектов</td><td class="sm">Объём работы и риск ссылочных конфликтов</td><td class="r dim">—</td></tr>
-                <tr><td>Помечено на удаление: документы</td><td class="sm">Там же</td><td class="sm">Документы тянут за собой движения по регистрам</td><td class="r dim">—</td></tr>
-                <tr><td>Самая старая дата пометки</td><td class="sm">Там же</td><td class="sm">Если годы — значит УПО не выполнялось никогда, первый прогон будет самым тяжёлым</td><td class="r dim">—</td></tr>
-                <tr><td>Дата последнего успешного УПО</td><td class="sm">Журнал регистрации, событие «Удаление объектов»</td><td class="sm">Есть ли вообще регламент</td><td class="r dim">—</td></tr>
-                <tr><td>Длительность последнего прогона</td><td class="sm">Журнал регистрации</td><td class="sm">Оценка окна, которое потребуется</td><td class="r dim">—</td></tr>
-                <tr><td>Объём журнала регистрации</td><td class="sm">Каталог базы, файл журнала</td><td class="sm">Часто даёт больше объёма, чем помеченные объекты</td><td class="r dim">—</td></tr>
-                <tr><td>Регламент обслуживания СУБД</td><td class="sm">План обслуживания</td><td class="sm">Реиндексация и обновление статистики после УПО обязательны</td><td class="r dim">—</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3 style="font-size:15px;margin:18px 0 8px">Чем этот контур упирается в задания</h3>
-          <div class="warnbox">Окно для УПО — только вне рабочего времени. Ночь занята: <code>resanopt_goods_full</code> идёт с 22:00 по 6–9 часов, Диадок с 21:30, sanmixpro с 22:00. Плотность ночи 1,14 против 0,98 днём. Значит, окно под удаление помеченных объектов появится не раньше, чем будет пересобрана ночь (работа «Пересборка ночного окна»), либо его придётся брать в выходные.</div>
-
-          <h3 style="font-size:15px;margin:18px 0 8px">Порядок работ контура</h3>
-          <div class="tw" style="border:1px solid var(--rule)">
-            <table>
-              <thead><tr><th>Шаг</th><th>Условие перехода к следующему</th></tr></thead>
-              <tbody>
-                <tr><td><b>Замер объёма базы и помеченных объектов</b></td><td class="sm">Все девять строк карточки заполнены</td></tr>
-                <tr><td><b>Решить, даёт ли УПО эффект</b><div class="sm">Сравнить объём помеченных объектов с топом таблиц</div></td><td class="sm">Если мусор в журнале регистрации или регистрах — контур меняет предмет, а не продолжается по инерции</td></tr>
-                <tr><td><b>Прогон удаления на копии базы с замером длительности</b></td><td class="sm">Известна длительность и список объектов, которые нельзя удалить из-за ссылок</td></tr>
-                <tr><td><b>Разбор конфликтов ссылок с владельцами данных</b></td><td class="sm">По каждому объекту решено: снять пометку, перенаправить ссылку или оставить</td></tr>
-                <tr><td><b>Первый прогон в рабочей базе в согласованном окне</b></td><td class="sm">Есть свежая резервная копия и подтверждённое окно</td></tr>
-                <tr><td><b>Регламент: периодичность, окно, ответственный, реиндексация после</b></td><td class="sm">Регламент записан и поставлен в расписание</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-        <div class="side">
-          <div>
-            <h4>Единица измерения</h4>
-            <p class="sm">Гигабайты объёма и часы монопольного окна. С машинным временем заданий не складывается — это другой ресурс.</p>
-          </div>
-          <div>
-            <h4>Известно</h4>
-            <ul><li class="dim">Ничего. Контур в аудит не входил</li></ul>
-          </div>
-          <div>
-            <h4 style="color:var(--bad)">Неизвестно</h4>
-            <ul class="miss">
-              <li>Весь замер «Объём базы и помеченные объекты» — девять показателей</li>
-              <li>Выполнялось ли УПО когда-либо</li>
-              <li>Есть ли копия базы для прогона</li>
-            </ul>
-          </div>
-          <div>
-            <h4>Оговорка</h4>
-            <p class="sm">Распространённое заблуждение: «удалим помеченные — база похудеет». Часто основной объём дают журнал регистрации, регистры сведений и таблицы итогов, а не помеченные объекты. Поэтому шаг «Решить, даёт ли УПО эффект» — точка, где контур может законно закончиться.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ── Толстый → тонкий клиент ── -->
-    <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden="">
-      <div class="pgrid">
-        <div class="main">
-          <div class="warnbox bad" style="margin-bottom:16px">
-            <b>Проверить в первую очередь — от этого зависит, существует ли контур.</b> Тонкий клиент работает только с управляемыми формами. Если рабочая база — это УТ 10.3 на обычных формах (так она описана в соседнем проекте по бухгалтерии: «Управление торговлей 10.3.7.8, обычные формы»), перевести пользователей на тонкий клиент нельзя в принципе, без замены конфигурации. Тогда предмет контура меняется: не «перевести на тонкий клиент», а «снизить нагрузку толстого клиента и трафик до сервера».
-          </div>
-
-          <h3 style="font-size:15px;margin-bottom:8px">Развилка</h3>
-          <div class="tw" style="border:1px solid var(--rule)">
-            <table>
-              <thead><tr><th>Если конфигурация…</th><th>То тонкий клиент</th><th>Что делаем вместо / дальше</th></tr></thead>
-              <tbody>
-                <tr><td><b>УТ 10.3, обычные формы</b><br><span class="sm">наиболее вероятно</span></td><td><span class="tag t-bad">невозможен</span></td><td class="sm">Контур переопределяется: терминальный доступ (RDP / RemoteApp) вместо прямого подключения по сети, настройка кэша конфигурации, разбор медленных форм, ограничение числа сеансов. Эффект — в трафике и времени открытия форм, а не в типе клиента</td></tr>
-                <tr><td><b>УТ 11, управляемые формы</b></td><td><span class="tag t-ok">возможен</span></td><td class="sm">Контур идёт как задумано: инвентаризация рабочих мест, пилот на группе, разбор функций, доступных только в толстом клиенте, перевод волнами</td></tr>
-                <tr><td><b>Смешанный режим</b><br><span class="sm">управляемое приложение с обычными формами в отдельных местах</span></td><td><span class="tag t-warn">частично</span></td><td class="sm">Переводится часть пользователей — те, кому не нужны обычные формы. Требуется перечень ролей и функций</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3 style="font-size:15px;margin:18px 0 8px">Карточка замера «Клиенты и сеансы» — что снять до любых решений</h3>
-          <div class="tw" style="border:1px solid var(--rule)">
-            <table>
-              <thead><tr><th>Показатель</th><th>Откуда берётся</th><th>Зачем нужен</th><th style="text-align:right">Значение</th></tr></thead>
-              <tbody>
-                <tr><td>Режим запуска конфигурации</td><td class="sm">Конфигуратор → свойства конфигурации → основной режим запуска</td><td class="sm">Решает развилку выше — существует ли контур</td><td class="r dim">—</td></tr>
-                <tr><td>Точный релиз и признак снятия с поддержки</td><td class="sm">Справка → О программе; Конфигуратор → Поддержка</td><td class="sm">В заметках проекта расходятся «УТ 8.3» и «УТ 10.3.7.8»</td><td class="r dim">—</td></tr>
-                <tr><td>Сеансов по типу клиента</td><td class="sm">Консоль администрирования кластера</td><td class="sm">Сколько людей реально затронет перевод</td><td class="r dim">—</td></tr>
-                <tr><td>Пиковая одновременность сеансов</td><td class="sm">Там же, в течение недели</td><td class="sm">Нагрузка на кластер и лицензии</td><td class="r dim">—</td></tr>
-                <tr><td>Способ подключения рабочих мест</td><td class="sm">Опрос подразделений</td><td class="sm">Локальная сеть, VPN или терминал — от этого зависит, в чём проблема</td><td class="r dim">—</td></tr>
-                <tr><td>Время открытия тяжёлых форм</td><td class="sm">Секундомер на 3–5 типовых операциях</td><td class="sm">Единственная метрика, которую заметят пользователи</td><td class="r dim">—</td></tr>
-                <tr><td>Жалобы: какие формы и в какое время</td><td class="sm">Опрос пользователей</td><td class="sm">Сверить с картой суток: совпадают ли пики с дневными выгрузками</td><td class="r dim">—</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <div class="warnbox acc" style="margin-top:16px">Последняя строка — самая ценная. Если жалобы на «зависания» приходятся на часы, где карта суток показывает полную выгрузку каталога, то причина в контуре «Регламентные задания», и перевод клиентов её не вылечит. Аудит и начался с жалоб на зависания — эту связь стоит проверить прежде, чем планировать работу с клиентами.</div>
-        </div>
-        <div class="side">
-          <div>
-            <h4>Единица измерения</h4>
-            <p class="sm">Секунды на открытие формы и число сеансов. Замеряется у пользователя, а не на сервере.</p>
-          </div>
-          <div>
-            <h4>Известно</h4>
-            <ul>
-              <li>Платформа 8.3.22.2208</li>
-              <li>Жалобы на зависания и долгое проведение форм в рабочее время — причина аудита</li>
-            </ul>
-          </div>
-          <div>
-            <h4 style="color:var(--bad)">Неизвестно</h4>
-            <ul class="miss">
-              <li>Режим запуска конфигурации — ключевой вопрос контура</li>
-              <li>Весь замер «Клиенты и сеансы»</li>
-              <li>Совпадают ли пики жалоб с пиками карты суток</li>
-            </ul>
-          </div>
-          <div>
-            <h4>Оговорка</h4>
-            <p class="sm">«Перевод на тонкий клиент» в запросе может означать не тип клиента, а желание ускорить работу пользователей. Если так, то развилка выше вообще не важна, а важен замер времени открытия форм.</p>
-          </div>
-        </div>
-      </div>
-    </div>
+<div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden><div class="warnbox acc"><b>Реализовано и применено.</b> Физически удалено более 1 млн объектов. Ошибок и нарушений целостности по итогам проверок не обнаружено.</div><div class="pgrid"><div class="main"><h3>Как масштабировано штатное решение</h3><ol><li>Проведено обследование базы с более чем 2 млн помеченных объектов.</li><li>Спроектирован комплексный анализ входящих и исходящих ссылок, используемых документов и критических зависимостей.</li><li>Объекты разделены на допустимые к удалению, зависимые пакеты и записи, требующие ручного разбора.</li><li>Организованы пакетное удаление, контроль транзакций и журналирование результатов.</li><li>Выполнены фактическое удаление и проверка результата в базе.</li></ol><p><a href="https://tork059.github.io/resan-revitech-backlog/#BL-022" target="_blank" rel="noopener">Замерить объём базы и помеченные объекты</a> · <a href="https://tork059.github.io/resan-revitech-backlog/#BL-030" target="_blank" rel="noopener">Сделать обработку удаления помеченных объектов</a></p></div><div class="side"><h4>Защита данных</h4><p>Используемые объекты и критические ссылки не удаляются без отдельного решения. Ограничения закрытых периодов сохраняются.</p><h4>Что не измерено</h4><p>Снижение размера базы в ГБ, длительность всего удаления и общий прирост скорости не зафиксированы. Показатель более 1 млн относится только к физически удалённым объектам.</p></div></div></div>
+    <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+<div class="warnbox acc"><b>Обследование закрыто.</b> Подтверждена конфигурация УТ 10.3.7.8 на обычных формах, платформа 8.3.22.2208. Переход на тонкий клиент требует рефакторинга; он выделен в отдельную задачу и остаётся в бэклоге.</div>
+<div class="pgrid"><div class="main"><h3>Выполнено</h3><ul><li>Проверен режим запуска конфигурации и ограничения обычных форм.</li><li>Проведён аудит пользовательской активности и нагрузки журналов заказов и реализаций за 28.09–02.10.2026.</li><li>Запущен дополнительный терминальный сервер и проведено сравнение работы пользователей. Общий прирост скорости по этому сравнению не подтверждён.</li></ul><p><a href="https://tork059.github.io/resan-revitech-backlog/#BL-024">Режим запуска конфигурации</a> · <a href="https://tork059.github.io/resan-revitech-backlog/#BL-027">Аудит пользовательской нагрузки</a> · <a href="https://tork059.github.io/resan-revitech-backlog/#BL-039">Терминальный сервер</a></p></div><div class="side"><h4>Дальнейшие решения</h4><p>Смена типа клиента не считается выполненной. Возврат к ней требует согласованного объёма рефакторинга и бюджета.</p><h4>Следующие замеры</h4><p>Время открытия тяжёлых форм, проведения документов и фактическая одновременность сеансов после оптимизации.</p></div></div></div>
   </section>
 
   <!-- ══ ОЧЕРЕДЬ ══ -->
-  <section class="block" id="och">
-    <h2>Очередь работ <em>все контуры в одном списке, отсортированы по отношению эффекта к усилию</em></h2>
-    <div class="pad">
-      <div class="filt" role="group" aria-label="Фильтр очереди">
-        <button type="button" data-f="all" aria-pressed="true">Все</button>
-        <button type="button" data-f="go" aria-pressed="false">Можно делать сейчас</button>
-        <button type="button" data-f="wait" aria-pressed="false">Ждёт данных или ответа</button>
-        <button type="button" data-f="jobs" aria-pressed="false">Задания</button>
-        <button type="button" data-f="vol" aria-pressed="false">Объём базы</button>
-        <button type="button" data-f="cli" aria-pressed="false">Клиенты</button>
-        <span class="sm" style="margin-left:6px"><b id="fc">17</b> строк</span>
-      </div>
-      <div class="tw" style="border:1px solid var(--rule)">
-        <table id="q">
-          <thead><tr><th>Работа</th><th style="text-align:right">Эффект<br>ч/сут в окне</th><th>Усилие</th><th>Готовность</th></tr></thead>
-          <tbody>
-            <tr data-g="jobs go"><td><b>Замерить ожидания на управляемых блокировках</b><div class="sm">Базовая линия до любых правок. Без неё результат проекта нечем подтвердить</div></td><td class="r dim">база</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-acc">делать первым</span></td></tr>
-            <tr data-g="jobs wait"><td><b>Битрикс: дневную серию обрезать по 14:00</b><div class="sm">Уходит старт 17:30. <code>9:10–19:00 / 10 000 с</code> → <code>9:00–14:00 / 10 000 с</code></div></td><td class="r">2,02</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-warn">ждёт ответа по каталогу</span></td></tr>
-            <tr data-g="jobs wait"><td><b>Остатки: разрядить интервал в окне до 600 с</b><div class="sm">Сейчас 180 с круглосуточно без окна</div></td><td class="r">0,82</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-warn">ждёт ответа по остаткам</span></td></tr>
-            <tr data-g="jobs go"><td><b>revitech_goods_full: старт 20:00 → 22:30</b><div class="sm">Самая дешёвая правка списка, бизнес-вопросов нет</div></td><td class="r">0,75</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-ok">готово</span></td></tr>
-            <tr data-g="jobs wait"><td><b>Insales: дневную серию обрезать по 14:00</b></td><td class="r">0,24</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-warn">ждёт ответа по каталогу</span></td></tr>
-            <tr data-g="jobs go"><td><b>revitech_prices_change: окно до 15:00</b><div class="sm">Сейчас мелочь, на проектном объёме перекроет день</div></td><td class="r">0,13</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-ok">готово</span></td></tr>
-            <tr data-g="jobs go"><td><b>Закрыть «зомби» и тип «один день»</b><div class="sm">goods_pictures, goods_change и четыре задания с нерабочим типом расписания</div></td><td class="r dim">риск</td><td><span class="bars"><i class="on"></i><i class="on"></i><i></i></span></td><td><span class="tag t-acc">блокер окна</span></td></tr>
-            <tr data-g="jobs go"><td><b>Задать ограничение длительности тяжёлым заданиям</b><div class="sm">Сейчас его нет ни у одного; функцию таймаута выполняет администратор вручную</div></td><td class="r dim">риск</td><td><span class="bars"><i class="on"></i><i class="on"></i><i></i></span></td><td><span class="tag t-acc">блокер окна</span></td></tr>
-            <tr data-g="jobs wait"><td><b>Пересобрать ночное окно</b><div class="sm">Развести старты 21:30 / 22:00 / 22:30; освободить место под первый прогон удаления помеченных объектов</div></td><td class="r dim">ночь</td><td><span class="bars"><i class="on"></i><i class="on"></i><i></i></span></td><td><span class="tag t-warn">после переноса revitech_goods_full</span></td></tr>
-            <tr data-g="jobs wait"><td><b>resanopt_goods_full на инкрементальную выгрузку</b><div class="sm">212,4 ч за 32 дня — крупнейший резерв базы; 6–9 ч на прогон</div></td><td class="r dim">ночь</td><td><span class="bars"><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="tag t-warn">ждёт разбора выгрузки каталога</span></td></tr>
-            <tr data-g="jobs wait"><td><b>Битрикс и Insales на дельта-обмен</b><div class="sm">Снимает компромисс по частоте актуализации, принятый при обрезке дневных серий</div></td><td class="r dim">резерв</td><td><span class="bars"><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td><span class="tag t-warn">ждёт состава выгрузок</span></td></tr>
-            <tr data-g="jobs go"><td><b>Разобрать ошибку Диадока и два задания со 100 % и 66 % ошибок</b></td><td class="r dim">стабильность</td><td><span class="bars"><i class="on"></i><i class="on"></i><i></i></span></td><td><span class="tag t-ok">готово</span></td></tr>
-            <tr data-g="jobs go"><td><b>Удалить 43 мёртвых задания, назначить владельцев 47 бесхозным</b></td><td class="r dim">порядок</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-ok">готово</span></td></tr>
-            <tr data-g="vol go"><td><b>Снять замер объёма базы и помеченных объектов</b><div class="sm">Девять показателей; без них контур не существует</div></td><td class="r dim">замер</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-acc">делать первым</span></td></tr>
-            <tr data-g="vol wait"><td><b>Прогон удаления на копии базы с замером длительности</b></td><td class="r dim">замер</td><td><span class="bars"><i class="on"></i><i class="on"></i><i></i></span></td><td><span class="tag t-warn">ждёт замера и копии базы</span></td></tr>
-            <tr data-g="cli go"><td><b>Выяснить основной режим запуска конфигурации</b><div class="sm">Обычное или управляемое приложение. Одна проверка в конфигураторе, решает судьбу всего контура</div></td><td class="r dim">развилка</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-acc">делать первым</span></td></tr>
-            <tr data-g="cli go"><td><b>Сверить часы жалоб пользователей с картой суток</b><div class="sm">Если пики совпадают с дневными выгрузками — лечится расписаниями заданий, а не клиентами</div></td><td class="r dim">диагноз</td><td><span class="bars"><i class="on"></i><i></i><i></i></span></td><td><span class="tag t-acc">делать первым</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-    <div class="pad">
-      <h3 style="font-size:14px;margin-bottom:10px">Эффект против усилия</h3>
-      <div class="mx">
-        <div class="yax">эффект</div>
-        <div class="ch ch1">низкое усилие</div>
-        <div class="ch ch2">высокое усилие</div>
-        <div class="q q1 hot"><span class="qt">делать сейчас</span>
-          <span class="node c1">Битрикс: серия до 14:00</span>
-          <span class="node c1">Остатки: разрядить в окне</span>
-          <span class="node c1">revitech_goods_full на 22:30</span>
-          <span class="node c1">Базовый замер блокировок</span>
-          <span class="node c3">Режим запуска конфигурации</span>
-          <span class="node c3">Сверка жалоб с картой суток</span>
-          <span class="node c2">Замер объёма и помеченных</span>
-        </div>
-        <div class="q q2"><span class="qt">планировать</span>
-          <span class="node c1">resanopt_goods_full на инкремент</span>
-          <span class="node c1">Дельта-обмен каталога</span>
-          <span class="node c1">Пересборка ночного окна</span>
-        </div>
-        <div class="q q3"><span class="qt">делать попутно</span>
-          <span class="node c1">Insales: серия до 14:00</span>
-          <span class="node c1">revitech_prices_change до 15:00</span>
-          <span class="node c1">Ограничение длительности</span>
-          <span class="node c1">Закрыть «зомби» и «один день»</span>
-          <span class="node c1">Чистка реестра заданий</span>
-        </div>
-        <div class="q q4"><span class="qt">не сейчас</span>
-          <span class="node c1">Ошибки Диадока и проблемных заданий</span>
-          <span class="node c2 blocked">Прогон удаления на копии базы</span>
-        </div>
-        <div class="xax">усилие →</div>
-      </div>
-      <p class="sm" style="margin-top:10px">Пунктиром — работы, заблокированные отсутствием данных. Цвет рамки — контур: <span class="node c1" style="padding:1px 5px">задания</span> <span class="node c2" style="padding:1px 5px">объём базы</span> <span class="node c3" style="padding:1px 5px">клиенты</span></p>
-    </div>
-  </section>
+  <section class="block" id="och"><h2>Оставшаяся очередь работ</h2><div class="pad"><div class="filt" role="group" aria-label="Фильтр очереди"><button type="button" data-f="all" aria-pressed="true">Все</button><button type="button" data-f="go" aria-pressed="false">Организационные работы</button><button type="button" data-f="wait" aria-pressed="false">Требует проработки</button><button type="button" data-f="jobs" aria-pressed="false">Задания</button><button type="button" data-f="vol" aria-pressed="false">Объём базы</button><button type="button" data-f="cli" aria-pressed="false">Клиенты</button><span class="sm"><b id="fc">8</b> строк</span></div><div class="tw"><table id="q"><thead><tr><th>Оставшаяся работа</th><th>Статус</th><th>Источник</th></tr></thead><tbody><tr data-g="jobs wait"><td>Дальнейшая настройка дневных выгрузок Insales и остатков</td><td>Бэклог</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-016" target="_blank" rel="noopener">Разрядить дневные выгрузки Insales и остатков</a></td></tr><tr data-g="jobs wait"><td>Актуализация нестабильных заданий и ограничений длительности</td><td>Бэклог</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-017" target="_blank" rel="noopener">Отключить «зомби»-задания и ограничить длительность</a></td></tr><tr data-g="jobs wait"><td>Дальнейшее развитие ночного регламента по свежим замерам</td><td>Бэклог</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-018" target="_blank" rel="noopener">Пересобрать расписание ночных заданий</a></td></tr><tr data-g="jobs wait"><td>Разбор ресурсоёмких выгрузок каталога</td><td>Бэклог</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-019" target="_blank" rel="noopener">Разобрать задания goods_full и goods_change</a></td></tr><tr data-g="jobs wait"><td>Переход Insales на выгрузку изменений</td><td>Бэклог</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-020" target="_blank" rel="noopener">Перевести Insales на выгрузку изменений</a></td></tr><tr data-g="jobs go"><td>Диадок и задания без назначенных владельцев</td><td>Бэклог</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-021" target="_blank" rel="noopener">Разобрать ошибки Диадока и бесхозные задания</a></td></tr><tr data-g="vol go"><td>Постоянный тестовый контур УТ</td><td>Бэклог</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-032" target="_blank" rel="noopener">Создать отдельную тестовую копию базы УТ</a></td></tr><tr data-g="cli wait"><td>Рефакторинг для перехода на тонкий клиент</td><td>Бэклог</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-040" target="_blank" rel="noopener">Переход с толстого клиента на тонкого</a></td></tr></tbody></table></div><p class="sm" style="margin-top:12px">Эти самостоятельные карточки остаются открытыми и не засчитаны как закрытые. Уже подтверждённый суммарный результат оптимизации 4 часа не означает, что выполнен каждый предложенный вариант исходного плана.</p></div></section>
 
   <!-- ══ ЗАМЕРЫ ══ -->
-  <section class="block" id="zam">
-    <h2>Журнал замеров <em>строка добавляется при каждом замере; правки без замера не считаются выполненными</em></h2>
-    <div class="pad">
-      <div class="tw" style="border:1px solid var(--rule)">
-        <table id="meas">
-          <thead><tr><th>Дата</th><th>Метрика</th><th style="text-align:right">Значение</th><th>Событие</th><th>Контур</th></tr></thead>
-          <tbody>
-            <tr><td class="m">16.08–16.09</td><td>Машинное время базы за 32 дня</td><td class="r">819,7 ч</td><td class="sm">Журнал регистрации, исходный аудит</td><td class="sm">Задания</td></tr>
-            <tr><td class="m">16.08–16.09</td><td>Запусков фоновых заданий в сутки</td><td class="r">≈ 6 033</td><td class="sm">Там же</td><td class="sm">Задания</td></tr>
-            <tr><td class="m">21.09</td><td>Машинное время в окне 15:00–21:00</td><td class="r">5,5 ч/сут</td><td class="sm">Расчёт по расписаниям 98 заданий</td><td class="sm">Задания</td></tr>
-            <tr><td class="m">21.09</td><td>Плотность окна 15:00–21:00</td><td class="r">0,92 ч/ч</td><td class="sm">Там же</td><td class="sm">Задания</td></tr>
-            <tr><td class="m">21.09</td><td>Плотность ночи 21:00–9:00</td><td class="r">1,14 ч/ч</td><td class="sm">Там же</td><td class="sm">Задания</td></tr>
-            <tr><td class="m">—</td><td>Ожидания на управляемых блокировках в окне</td><td class="r dim">не замерялось</td><td class="sm">Базовый замер, до правок расписаний</td><td class="sm">Задания</td></tr>
-            <tr><td class="m">—</td><td>Время открытия тяжёлых форм</td><td class="r dim">не замерялось</td><td class="sm">Замер «Клиенты и сеансы»</td><td class="sm">Клиенты</td></tr>
-            <tr><td class="m">—</td><td>Размер базы</td><td class="r dim">не замерялось</td><td class="sm">Замер «Объём базы и помеченные объекты»</td><td class="sm">Объём базы</td></tr>
-            <tr><td class="m">—</td><td>Помечено на удаление объектов</td><td class="r dim">не замерялось</td><td class="sm">Замер «Объём базы и помеченные объекты»</td><td class="sm">Объём базы</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="warnbox" style="margin-top:14px">Проект начался с жалоб на зависания, то есть с ощущений. Пять верхних строк — исходные показатели контура заданий. Результаты дополнительного недельного аудита приведены ниже. Четыре нижних заполняются до того, как что-либо править, иначе сравнивать «после» будет не с чем.</div>
-    </div>
-  </section>
+  <section class="block" id="zam"><h2>Журнал показателей и результатов</h2><div class="pad"><div class="tw"><table id="meas"><thead><tr><th>Дата / срез</th><th>Показатель</th><th>Результат</th><th>Источник</th></tr></thead><tbody><tr><td>16.08–16.09.2026</td><td>Исходное машинное время за 32 дня</td><td>819,7 ч</td><td>Исторический журнал</td></tr><tr><td>21.09.2026</td><td>Исходная нагрузка окна 15:00–21:00</td><td>5,5 ч/сут</td><td>Модель расписаний, не текущий замер</td></tr><tr><td>21.09.2026</td><td>Исходная ночная плотность</td><td>1,14 ч/ч</td><td>До оптимизации</td></tr><tr><td>19.10.2026</td><td>Обследование объёма и помеченных объектов</td><td>Завершено</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-022" target="_blank" rel="noopener">Замерить объём базы и помеченные объекты</a></td></tr><tr><td>На 09.12.2026</td><td>Освобождённое дневное окно по итогам комплекса работ</td><td>4 часа</td><td>Подтверждение руководителя проекта</td></tr><tr><td>На 09.12.2026</td><td>Ночное выполнение регламентных и фоновых заданий</td><td>Оптимизировано</td><td>Подтверждено; итоговый показатель в часах не указан</td></tr><tr><td>На 09.12.2026</td><td>Физически удалённые объекты</td><td>Более 1 млн</td><td>Подтверждение руководителя проекта; ошибок не обнаружено</td></tr><tr><td>09.12.2026</td><td>Обработанные карточки контрагентов УТ</td><td>Около 50 тыс.</td><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-029" target="_blank" rel="noopener">Сделать обработку поиска дублей контрагентов</a></td></tr><tr><td>—</td><td>Уменьшение размера базы и общий прирост скорости</td><td>Не зафиксированы</td><td>Не выводятся из количества удалённых объектов</td></tr></tbody></table></div></div></section>
 
   <!-- ══ НЕДЕЛЬНЫЙ АУДИТ ══ -->
   <section class="block" id="audit" style="scroll-margin-top:76px">
@@ -403,32 +181,14 @@
   </section>
 
   <!-- ══ ВОПРОСЫ ══ -->
-  <section class="block">
-    <h2>Что выяснить <em>вопрос держит работу, пока на него нет ответа</em></h2>
-    <div class="pad">
-      <div class="tw" style="border:1px solid var(--rule)">
-        <table id="qa">
-          <thead><tr><th>Вопрос</th><th>Держит работу</th><th>Кому</th></tr></thead>
-          <tbody>
-            <tr><td>Какая задержка актуализации каталога на сайтах допустима? Известно ли, что выгрузка идёт полным каталогом днём каждые 2 ч 46 мин — это решение или наследие настройки?</td><td class="sm">«Битрикс: серия до 14:00», «Insales: серия до 14:00»</td><td class="sm">Бизнес</td></tr>
-            <tr><td>Какая задержка допустима по остаткам? Круглосуточные 180 секунд — требование или настройка по умолчанию?</td><td class="sm">«Остатки: разрядить в окне»</td><td class="sm">Бизнес</td></tr>
-            <tr><td>Профиль нового регламентного задания: длительность прогона, периодичность, какие объекты пишет, жёсткие ли границы окна</td><td class="sm">весь контур «Регламентные задания»</td><td class="sm">Заказчик доработки</td></tr>
-            <tr><td>Почему полная выгрузка каталога идёт 6–9 часов и возможна ли инкрементальная? Кто и зачем обрывает её сеанс вручную?</td><td class="sm">«resanopt_goods_full на инкремент»</td><td class="sm">Разработчик обменов</td></tr>
-            <tr><td>Что за массивы данных выгружаются на Битрикс, Insales и дилерам и куда они направлены?</td><td class="sm">«Дельта-обмен каталога»</td><td class="sm">Разработчик обменов</td></tr>
-            <tr><td>Есть ли актуальная копия рабочей базы для прогонов и проверок?</td><td class="sm">«Прогон удаления на копии базы», «resanopt_goods_full на инкремент»</td><td class="sm">Администратор 1С</td></tr>
-            <tr><td>Что означает «перевести пользователей на тонкий клиент»: сменить тип клиента или ускорить работу пользователей? От ответа зависит предмет контура</td><td class="sm">весь контур «Толстый → тонкий клиент»</td><td class="sm">Инициатор задачи</td></tr>
-            <tr><td>Кто владельцы 47 заданий без владельца? Три активных обмена работают на учётной записи подрядчика</td><td class="sm">«Чистка реестра заданий»</td><td class="sm">Руководство</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
+<section class="block" id="questions"><h2>Что уточнить при следующем обновлении</h2><div class="pad"><div class="tw"><table id="qa"><thead><tr><th>Вопрос</th><th>Зачем нужен ответ</th><th>Ответственный</th></tr></thead><tbody><tr><td>Каковы фактические длительности и расписания после изменений?</td><td>Обновить модель суток по свежему журналу, сохранив исходный срез для сравнения</td><td>Администратор 1С и разработчик обменов</td></tr><tr><td>Какой эффект очистки в ГБ и длительности массовых операций?</td><td>Разделить факт удаления объектов и эффект по ресурсам</td><td>Администратор СУБД</td></tr><tr><td>Когда и при каком бюджете возвращаться к тонкому клиенту?</td><td>Обследование закончено; переход требует отдельного рефакторинга</td><td>Руководство</td></tr><tr><td>Как закреплены резервное копирование, окно обслуживания и тестовая база?</td><td>Закрепить эксплуатацию уже внедрённого механизма очистки</td><td>Владельцы системы</td></tr></tbody></table></div></div></section>
 
+<section class="block" id="completed"><h2>Закрытые работы и фактические результаты</h2><div class="pad"><div class="tw"><table><thead><tr><th>Закрытая работа</th><th>Дата закрытия</th><th>Фактический результат</th></tr></thead><tbody><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-014" target="_blank" rel="noopener">Замерить ожидания на блокировках до правок</a></td><td>2026-10-14</td><td>Подрядчик проверил управляемые блокировки: их влияние как основной причины общей низкой производительности не подтвердилось.</td></tr><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-022" target="_blank" rel="noopener">Замерить объём базы и помеченные объекты</a></td><td>2026-10-19</td><td>Первичный анализ объёма и помеченных объектов выполнен до проектирования обработки. Позднее подтверждён исходный масштаб более 2 млн объектов.</td></tr><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-024" target="_blank" rel="noopener">Проверить режим запуска конфигурации УТ</a></td><td>2026-10-19</td><td>Подтверждена УТ 10.3 на обычных формах: переход на тонкий клиент требует рефакторинга. Обследование закрыто; отдельная задача перехода остаётся в бэклоге.</td></tr><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-026" target="_blank" rel="noopener">Разобрать нагрузку журналов заказов и реализаций</a></td><td>2026-10-08</td><td>Нагрузка журналов заказов и реализаций разобрана в составе аудита пользовательской активности за 28.09–02.10.</td></tr><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-027" target="_blank" rel="noopener">Провести аудит нагрузки по пользователям</a></td><td>2026-10-06</td><td>Проведён аудит пользовательской нагрузки; подробные результаты включены в проект.</td></tr><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-028" target="_blank" rel="noopener">Освободить дневное окно для выгрузки склада</a></td><td>2026-10-22</td><td>Отключена дублирующая выгрузка на Битрикс. В журнале первого этапа зафиксировано 1,5–2 ч; итог всего комплекса оптимизации по подтверждению руководителя проекта — 4 часа дневного окна и оптимизированное ночное выполнение.</td></tr><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-029" target="_blank" rel="noopener">Сделать обработку поиска дублей контрагентов</a></td><td>2026-12-09</td><td>В УТ обработано около 50 тыс. карточек контрагентов без зарегистрированных ошибок. Около 1 тыс. карточек в 390 группах с критическими ссылками или закрытым периодом исключены из массовой обработки.</td></tr><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-030" target="_blank" rel="noopener">Сделать обработку удаления помеченных объектов</a></td><td>2026-12-09</td><td>Штатное решение масштабировано для комплексного анализа зависимостей и пакетного удаления. Физически удалено более 1 млн объектов; по результатам проверок ошибок и нарушений целостности данных не обнаружено.</td></tr><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-031" target="_blank" rel="noopener">Переделать выгрузку на сайт Битрикс</a></td><td>2026-10-14</td><td>Технический анализ выявил дубль действующего задания sanmixpro_goods_full. Лишняя выгрузка отключена; карта процессного времени пересчитана.</td></tr><tr><td><a href="https://tork059.github.io/resan-revitech-backlog/#BL-039" target="_blank" rel="noopener">Развернуть новый терминальный сервер</a></td><td>2026-10-14</td><td>Новый терминальный сервер запущен. Проведён сравнительный аудит пользователей на новом и старом серверах; общий прирост скорости отдельно не подтверждён.</td></tr></tbody></table></div><p class="sm">Объединённые и отменённые дубли задач не учитываются как самостоятельные результаты. Сведения о средствах и товарных остатках, банке и обмене УТ → БП находятся в <a href="https://tork059.github.io/resan-revitech-buh/">связанном бухгалтерском проекте</a>.</p></div></section>
   <!-- ══ ЛЕНТА ══ -->
   <section class="block" id="lenta">
     <h2>Лента проекта <em>решения, находки и изменения документа одной хронологией</em></h2>
     <div class="pad">
-      <div class="feed">
+      <div class="feed"><div class="fitem"><span class="fd">09.12.2026</span><span class="fb"><b>Проект актуализирован по результатам закрытых работ</b><p>Оптимизированы регламентные и фоновые задания: освобождено 4 часа дневного окна, ночное выполнение оптимизировано. Масштабировано штатное удаление: физически удалено более 1 млн объектов без выявленных ошибок. Закрыты обследования блокировок, пользовательской нагрузки и применимости тонкого клиента. Старые аудиты сохранены как исторические данные.</p></span></div>
         <div class="fitem"><span class="fd">12.10.2026</span><span class="fb"><b>Опубликовано сравнение работы пользователей на двух терминальных серверах</b><p>Одни и те же 6 пользователей, две пятницы: объём событий данных снизился на 31,5%, заметного общего ускорения не выявлено. <a href="#terminals">Показатели и подробное сравнение</a> добавлены отдельным разделом.</p></span></div>
         <div class="fitem"><span class="fd">07.10.2026</span><span class="fb"><b>Подробный аудит стал страницей проекта</b><p>Отчёт открывается в общем стиле пульта: таблицы, карта активности, поиск по пользователям и приоритетные проверки.</p></span></div>
         <div class="fitem"><span class="fd">06.10.2026</span><span class="fb"><b>Проведён недельный аудит активности пользователей</b><p>Проанализирован журнал за 28.09–02.10, 09:00–19:00. <a href="#audit">Краткие выводы и подробный отчёт</a> добавлены отдельным разделом.</p></span></div>
@@ -442,12 +202,8 @@
     </div>
   </section>
 
-  <footer>
-    <span>Черновик 0.7 от 12.10.2026. Данные контура «Регламентные задания»: журнал регистрации за 16.08–16.09.2026, выгрузка расписаний от 21.09.2026. Недельный аудит активности: 28.09–02.10.2026, 09:00–19:00. Сравнение терминальных серверов: 02.10 и 09.10.2026. Объём базы и применимость тонкого клиента требуют отдельного обследования.</span>
-    <span>Пустая шкала и прочерк означают «не измерено», а не «ноль».</span>
-  </footer>
+  <footer><span>Версия 0.8 от 09.12.2026. Источники: закрытые задачи бэклога, технические аудиты и подтверждение руководителя проекта. Карта суток — исходный срез августа–сентября, отчёты по пользователям и терминалам — октябрь 2026.</span><span>Непредоставленный количественный результат отмечен отдельно и не считается нулём.</span></footer>
 </div>
-
 <script>
 (function(){
   "use strict";
